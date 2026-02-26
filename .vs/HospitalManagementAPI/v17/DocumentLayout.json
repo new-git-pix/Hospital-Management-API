@@ -1,0 +1,486 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ManjuJose_Works\\HospitalManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\migrations\\20260226040008_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\migrations\\20260226040008_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\controllers\\medicalrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\controllers\\medicalrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\medicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\medicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\imedicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\imedicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\repositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\repositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\dtos\\medicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\dtos\\medicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\dtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\dtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\dtos\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\dtos\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|c:\\manjujose_works\\hospitalmanagementapi\\hospitalmanagementapi\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA614E9-A9E7-48CA-B8A3-21B0E34C080F}|HospitalManagementAPI\\HospitalManagementAPI.csproj|solutionrelative:hospitalmanagementapi\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260226040008_InitialCreate.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Migrations\\20260226040008_InitialCreate.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Migrations\\20260226040008_InitialCreate.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Migrations\\20260226040008_InitialCreate.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Migrations\\20260226040008_InitialCreate.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:00:09.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicalRecordsController.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\MedicalRecordsController.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Controllers\\MedicalRecordsController.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\MedicalRecordsController.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Controllers\\MedicalRecordsController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:57:53.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:57:14.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Controllers\\DoctorsController.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAA1wGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:56:40.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAgwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:55:57.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAgwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:55:20.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Program.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Program.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:54:31.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\appsettings.json",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\appsettings.json",
+              "RelativeToolTip": "HospitalManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T03:54:02.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MedicalRecordRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\MedicalRecordRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\MedicalRecordRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\MedicalRecordRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\MedicalRecordRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:53:25.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMedicalRecordRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IMedicalRecordRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\IMedicalRecordRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IMedicalRecordRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\IMedicalRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:52:56.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\AppointmentRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\AppointmentRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\AppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:52:23.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\IAppointmentRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IAppointmentRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:51:41.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\DoctorRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\DoctorRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\DoctorRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:51:11.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\IDoctorRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IDoctorRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:50:39.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\PatientRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:49:55.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Repositories\\IPatientRepository.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Repositories\\IPatientRepository.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Repositories\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:49:26.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:48:33.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MedicalRecordDto.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\MedicalRecordDto.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\DTOs\\MedicalRecordDto.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\MedicalRecordDto.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\DTOs\\MedicalRecordDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:10:47.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppointmentDto.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\AppointmentDto.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\DTOs\\AppointmentDto.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\AppointmentDto.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\DTOs\\AppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:10:08.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DoctorDto.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\DoctorDto.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\DTOs\\DoctorDto.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\DoctorDto.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\DTOs\\DoctorDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:09:20.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PatientDto.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\PatientDto.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\DTOs\\PatientDto.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\PatientDto.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\DTOs\\PatientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:08:44.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:08:14.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:07:39.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Models\\MedicalRecord.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\MedicalRecord.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Models\\MedicalRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:05:51.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Models\\Appointment.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\Appointment.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:05:00.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Models\\Doctor.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\Doctor.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:03:53.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Models\\Patient.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\Patient.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Models\\Patient.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:02:38.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "HospitalManagementAPI\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\ManjuJose_Works\\HospitalManagementAPI\\HospitalManagementAPI\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "HospitalManagementAPI\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:01:54.526Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
